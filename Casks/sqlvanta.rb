@@ -16,6 +16,8 @@ cask "sqlvanta" do
     strategy :github_latest
   end
 
+  depends_on :macos
+
   app "SQLvanta.app"
   binary "#{appdir}/SQLvanta.app/Contents/MacOS/sqlvanta-cli"
 
