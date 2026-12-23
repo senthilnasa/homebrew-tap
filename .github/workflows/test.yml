@@ -1,0 +1,25 @@
+name: Test
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  cask:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Use this checkout as the tap
+        run: |
+          mkdir -p "$(brew --repository)/Library/Taps/senthilnasa"
+          cp -R "$GITHUB_WORKSPACE" "$(brew --repository)/Library/Taps/senthilnasa/homebrew-tap"
+          brew trust senthilnasa/tap 2>/dev/null || true
+      - run: brew style senthilnasa/tap
+      - run: brew install --cask senthilnasa/tap/sqlvanta
+      - run: sqlvanta-cli --version
+      - run: test -d /Applications/SQLvanta.app
+      - run: brew uninstall --cask senthilnasa/tap/sqlvanta
