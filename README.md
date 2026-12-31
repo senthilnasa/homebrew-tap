@@ -6,5 +6,4 @@
 brew install --cask senthilnasa/tap/sqlvanta
 ```
 
-SQLvanta is not notarized by Apple yet, so macOS may refuse to open it at first. Allow it under
-System Settings > Privacy & Security.
+From version 2.5.0 SQLvanta is signed and notarized by Apple, so macOS opens it without a warning.
