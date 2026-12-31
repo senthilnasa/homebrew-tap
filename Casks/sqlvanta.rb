@@ -1,9 +1,9 @@
 cask "sqlvanta" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.4.2"
-  sha256 arm:   "9382542196afc23083564d8f91543338f442c24977fd983a79a2591c1840313c",
-         intel: "5166c4d9b5eb837ddeb9536d2054fcf519a5b62b17c52a49ca2a2e699973c37f"
+  version "2.5.0"
+  sha256 arm:   "e623346e3f366db2a328d0bdaa12dee3a45b4f04d88fd4b472da49bac71de1c5",
+         intel: "9cea961b7f22a39f74c5fba364da1523a9281645319fdecc371a30920ce7f4c9"
 
   url "https://github.com/senthilnasa/sqlvanta/releases/download/v#{version}/sqlvanta-macos-#{arch}.dmg",
       verified: "github.com/senthilnasa/sqlvanta/"
@@ -20,9 +20,4 @@ cask "sqlvanta" do
 
   app "SQLvanta.app"
   binary "#{appdir}/SQLvanta.app/Contents/MacOS/sqlvanta-cli"
-
-  caveats <<~EOS
-    SQLvanta is not notarized by Apple yet. If macOS refuses to open it, allow it
-    under System Settings > Privacy & Security.
-  EOS
 end
