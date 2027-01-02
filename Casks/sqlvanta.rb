@@ -1,9 +1,9 @@
 cask "sqlvanta" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.5.1"
-  sha256 arm:   "e928fa680c5e8f09ba926df2048d6ab6325de1f4cc17cd4c6ad1fd545f1ca9f1",
-         intel: "6ed5d78009dcf1f54d00d0e5defe836c21f54bc6bb4648a31d6b61bb586983db"
+  version "2.6.0"
+  sha256 arm:   "d2a496d6103a96d78f2a0d1b483868a4033e7f34323608267ad5458032dc9f96",
+         intel: "2c8e8d8a133ebeb5582caec69e57740b14b39a376536ba3d7af9191459af3151"
 
   url "https://github.com/senthilnasa/sqlvanta/releases/download/v#{version}/sqlvanta-macos-#{arch}.dmg",
       verified: "github.com/senthilnasa/sqlvanta/"
